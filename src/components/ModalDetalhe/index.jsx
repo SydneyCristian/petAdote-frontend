@@ -25,7 +25,7 @@ export default function ModalDetalhe({ animal, onFechar, onAdotar }) {
     <div className="fixed inset-0 bg-black/40 flex items-center justify-center z-50 p-4">
       <div className="bg-white rounded-2xl w-full max-w-md shadow-2xl overflow-hidden max-h-[90vh] overflow-y-auto">
 
-        {/* Foto/emoji */}
+        
         <div className={`relative flex items-center justify-center overflow-hidden ${disponivel ? "bg-orange-50" : "bg-gray-50"}`} style={{ minHeight: "10rem" }}>
           {animal.foto ? (
             <img src={animal.foto} alt={animal.nome} className="w-full h-52 object-cover" />
